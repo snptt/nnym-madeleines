@@ -4,61 +4,42 @@
     "href": "文章随笔.html",
     "title": "文章随笔",
     "section": "",
-    "text": "开放给支队员投稿，鼓励支队员梳理自己的想法，形成较为完整的文章。",
-    "crumbs": [
-      "文章随笔"
-    ]
+    "text": "开放给支队员投稿，鼓励支队员梳理自己的想法，形成较为完整的文章。"
   },
   {
     "objectID": "方法论/田野调查/index.html",
     "href": "方法论/田野调查/index.html",
     "title": "田野调查",
     "section": "",
-    "text": "什么是田野调查",
-    "crumbs": [
-      "方法论",
-      "田野调查",
-      "概览"
-    ]
+    "text": "什么是田野调查"
   },
   {
     "objectID": "背景知识/基层医疗国别研究/index.html",
     "href": "背景知识/基层医疗国别研究/index.html",
     "title": "基层医疗国别研究",
     "section": "",
-    "text": "已有研究的综述",
-    "crumbs": [
-      "背景知识",
-      "基层医疗国别研究",
-      "概览"
-    ]
+    "text": "已有研究的综述"
   },
   {
     "objectID": "原始资料.html",
     "href": "原始资料.html",
     "title": "原始资料",
     "section": "",
-    "text": "包括所有原始信息，如访谈录音、观察记录等。\n需要设计一套数据管理方法。",
-    "crumbs": [
-      "原始资料"
-    ]
+    "text": "包括所有原始信息，如访谈录音、观察记录等。\n需要设计一套数据管理方法。"
   },
   {
     "objectID": "Toolbox.html",
     "href": "Toolbox.html",
     "title": "Toolbox",
     "section": "",
-    "text": "存放访谈大纲、观察模版等实践过程中要用的材料。",
-    "crumbs": [
-      "Toolbox"
-    ]
+    "text": "存放访谈大纲、观察模版等实践过程中要用的材料。"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "书架",
     "section": "",
-    "text": "社会科学研究\n\n\n\n\n\n\n\n\n\n田野调查\n\n\n\n\n\n\n\n\n\n其他\n\n\n\n\n\n\n\n\n\n深圳\n\n\n\n\n\n\n\n\n\nPHC 概念史\n\n\n\n\n\n\n\n\n\n基层医疗政策梳理\n\n\n\n\n\n\n\n\n\n卫生经济学\n\n\n\n\n\n\n\n\n\n卫生管理学\n\n\n\n\n\n\n\n\n\n全科医学\n\n\n\n\n\n\n\n\n\n卫生政策研究刊物综述\n\n\n\n\n\n\n\n\n\n基层医疗国别研究\n\n\n\n\n\n\n\n\n\n推荐阅读\n\n\n\n\n\n\n\n\n\n文章随笔\n\n\n\n\n\n\n\n\n\n原始资料\n\n\n\n\n\n\n\n\n\nToolbox\n\n\n\n\n\nNo matching items",
+    "text": "方法论\n    \n      社会科学研究3 章\n      田野调查1 章\n      其他\n    \n  \n  \n    背景知识\n    \n      深圳6 章\n      PHC 概念史\n      基层医疗政策梳理5 章\n      卫生经济学\n      卫生管理学\n      全科医学3 章\n      卫生政策研究刊物综述\n      基层医疗国别研究1 章\n      推荐阅读\n    \n  \n  \n    实践资料\n    \n      文章随笔\n      原始资料\n      Toolbox",
     "crumbs": [
       "书架"
     ]
@@ -68,47 +49,27 @@
     "href": "背景知识/基层医疗政策梳理/index.html",
     "title": "基层医疗政策梳理",
     "section": "",
-    "text": "国家层面的政策文件\n广东省的政策文件\n深圳市政策文件\n术语表\n指标与数据解读",
-    "crumbs": [
-      "背景知识",
-      "基层医疗政策梳理",
-      "概览"
-    ]
+    "text": "国家层面的政策文件\n广东省的政策文件\n深圳市政策文件\n术语表\n指标与数据解读"
   },
   {
     "objectID": "背景知识/深圳/index.html",
     "href": "背景知识/深圳/index.html",
     "title": "深圳",
     "section": "",
-    "text": "基本情况介绍\n城市发展历史\n社会结构\n医疗相关背景\n点位画像\n术语表",
-    "crumbs": [
-      "背景知识",
-      "深圳",
-      "概览"
-    ]
+    "text": "基本情况介绍\n城市发展历史\n社会结构\n医疗相关背景\n点位画像\n术语表"
   },
   {
     "objectID": "背景知识/全科医学/index.html",
     "href": "背景知识/全科医学/index.html",
     "title": "全科医学",
     "section": "",
-    "text": "从“通科医生”到独立学科\n生物-心理-社会模式\n中国路径与深圳落点",
-    "crumbs": [
-      "背景知识",
-      "全科医学",
-      "概览"
-    ]
+    "text": "从通科医生到独立学科\n生物-心理-社会模式\n中国路径与深圳落点"
   },
   {
     "objectID": "方法论/社会科学研究/index.html",
     "href": "方法论/社会科学研究/index.html",
     "title": "社会科学研究",
     "section": "",
-    "text": "什么是社会科学研究\n社会科学研究的分类\n田野调查的地位",
-    "crumbs": [
-      "方法论",
-      "社会科学研究",
-      "概览"
-    ]
+    "text": "什么是社会科学研究\n社会科学研究的分类\n田野调查的地位"
   }
 ]
