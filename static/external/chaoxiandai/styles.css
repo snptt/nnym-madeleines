@@ -1,0 +1,97 @@
+/* 潮间带：纸白 #F2EFE6 · 墨 #141A18 · 水道青 #1E5C57 */
+:root {
+  --kb-paper: #F2EFE6;
+  --kb-ink: #141A18;
+  --kb-teal: #1E5C57;
+  --kb-rule: #D8D1BF;
+  --kb-mute: #6B675C;
+}
+
+body {
+  background-color: var(--kb-paper);
+  color: var(--kb-ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5,
+.quarto-title h1.title,
+.navbar-brand,
+.sidebar-title {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+}
+
+a { color: var(--kb-teal); }
+a:hover { color: var(--kb-ink); }
+
+/* 顶部导航 */
+.navbar {
+  background-color: var(--kb-paper) !important;
+  border-bottom: 1px solid var(--kb-rule);
+}
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: var(--kb-ink) !important;
+  font-family: "Noto Serif SC", "Songti SC", serif;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--kb-teal) !important;
+}
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+/* 左侧目录 */
+#quarto-sidebar,
+.sidebar-navigation {
+  background-color: var(--kb-paper);
+}
+.sidebar-title { color: var(--kb-ink); font-weight: 700; }
+.sidebar-item .sidebar-item-text.active,
+.sidebar-item .sidebar-link.active {
+  color: var(--kb-teal) !important;
+  font-weight: 600;
+}
+.sidebar-item .sidebar-link { color: var(--kb-ink); }
+
+/* 标题与分隔线 */
+.quarto-title .title { color: var(--kb-ink); }
+h2 {
+  border-bottom: 1px solid var(--kb-rule);
+  padding-bottom: .35rem;
+  margin-top: 2.2rem;
+}
+
+/* 页首的负责/供稿说明 */
+.kb-meta {
+  font-size: .86rem;
+  color: var(--kb-mute);
+  letter-spacing: .04em;
+  margin: -0.4rem 0 1.6rem;
+}
+
+/* 待写占位 */
+.kb-todo {
+  color: var(--kb-mute);
+  font-style: italic;
+}
+
+/* 表格 */
+table {
+  border-color: var(--kb-rule);
+}
+thead {
+  border-bottom: 2px solid var(--kb-ink);
+}
+.table > :not(caption) > * > * {
+  padding: .55rem .75rem;
+}
+
+/* 右侧页内目录 */
+#TOC .nav-link { color: var(--kb-teal); }
+#TOC .nav-link.active { color: var(--kb-ink); border-left-color: var(--kb-teal) !important; }
+
+/* 索引表：首列主题名、末列负责不折行 */
+.kb-index td:first-child, .kb-index th:first-child,
+.kb-index td:last-child, .kb-index th:last-child { white-space: nowrap; }
