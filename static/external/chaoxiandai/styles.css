@@ -88,9 +88,11 @@ thead {
   padding: .55rem .75rem;
 }
 
-/* 右侧页内目录 */
-#TOC .nav-link { color: var(--kb-teal); }
-#TOC .nav-link.active { color: var(--kb-ink); border-left-color: var(--kb-teal) !important; }
+.sidebar nav[role="doc-toc"] ul > li > a { color: var(--kb-teal) !important; }
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: var(--kb-ink) !important;
+  border-left-color: var(--kb-teal) !important;
+}
 
 /* 索引表：首列主题名、末列负责不折行 */
 .kb-index td:first-child, .kb-index th:first-child,
