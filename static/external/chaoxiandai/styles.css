@@ -1,147 +1,172 @@
 /* 白衣乡路 · 潮间带 —— 纸白 / 墨 / 水道青 */
 :root {
   --paper: #F7F4EC;
-  --card: #FBF9F2;
+  --card: #FCFAF4;
   --ink: #1B201E;
   --teal: #1E5C57;
-  --rule: #DCD5C3;
+  --rule: #E2DCCB;
   --mute: #6D695C;
 }
 
-html { background: var(--paper); }
+html, body { background: var(--paper); }
 body {
-  background: var(--paper);
   color: var(--ink);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   font-size: 17px;
   line-height: 1.85;
   -webkit-font-smoothing: antialiased;
 }
-
-h1, h2, h3, h4,
-.sidebar-title {
-  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
 }
-
 a { color: var(--teal); }
-a:hover { color: #123F3B; }
+a:hover { color: #12403C; }
 
-/* —— 左侧：这本书的目录 —— */
+/* —— 顶栏：同纸白、无下边线 —— */
+#quarto-header { background: var(--paper) !important; }
+.navbar, .quarto-secondary-nav {
+  background: var(--paper) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+.navbar { min-height: 58px; }
+.navbar-brand {
+  color: var(--ink) !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.navbar-brand:hover { color: var(--ink) !important; }
+#quarto-search input,
+.aa-Input {
+  background: transparent !important;
+  color: var(--ink) !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-size: .92rem !important;
+}
+#quarto-search input::placeholder,
+.aa-Input::placeholder { color: var(--mute) !important; }
+.aa-Form {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+.aa-Form svg { color: var(--mute) !important; }
+.aa-Form:focus-within { box-shadow: none !important; }
+
+/* —— 侧栏：无竖线；当前项用颜色 —— */
 #quarto-sidebar {
   background: var(--paper) !important;
-  border-right: 1px solid var(--rule);
-  padding-top: .8rem;
+  border: none !important;
+  padding-top: .6rem;
 }
-.sidebar-title { font-size: 1.15rem; font-weight: 700; }
-.sidebar-title a { color: var(--ink) !important; }
 #quarto-sidebar .sidebar-item .sidebar-link {
-  color: #3A423E;
+  color: #4A504B;
   font-size: .95rem;
-  line-height: 1.65;
-  padding-left: .55rem;
-  border-left: 2px solid transparent;
+  line-height: 1.6;
+  padding: .22rem .4rem;
+  border: none !important;
+  border-radius: 4px;
 }
-#quarto-sidebar .sidebar-item .sidebar-link:hover { color: var(--teal); }
+#quarto-sidebar .sidebar-item .sidebar-link:hover {
+  color: var(--teal);
+  background: rgba(30, 92, 87, .06);
+}
 #quarto-sidebar .sidebar-item .sidebar-link.active {
   color: var(--teal) !important;
   font-weight: 600;
-  border-left-color: var(--teal);
+  background: transparent;
 }
 
 /* —— 正文 —— */
 #quarto-document-content { max-width: 760px; }
-#quarto-document-content:has(.kb-shelf) { max-width: 1000px; }
+#quarto-document-content:has(.kb-shelf) {
+  max-width: 1020px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.quarto-title .title { font-size: 1.9rem; line-height: 1.32; letter-spacing: .01em; }
+.quarto-title-breadcrumbs { display: none !important; }
 
-/* 顶栏：与纸白同底，不要灰带 */
-.navbar, .quarto-secondary-nav, #quarto-header {
-  background: var(--paper) !important;
-}
-.navbar {
-  border-bottom: 1px solid var(--rule) !important;
-  min-height: 58px;
-  box-shadow: none !important;
-}
-.navbar-brand {
-  color: var(--ink) !important;
-  font-family: "Songti SC", "STSong", serif !important;
-  font-weight: 700;
-  font-size: 1.15rem;
-}
-.navbar-brand:hover { color: var(--ink) !important; }
-.navbar .quarto-navbar-tools .bi,
-.navbar .navbar-toggler { color: var(--ink); }
-#quarto-search input { background: transparent !important; }
-
-/* 页脚：去掉灰线，用细纸线 */
+/* —— 页脚：无上边线 —— */
 .footer, .nav-footer {
   background: transparent !important;
-  border-top: 1px solid var(--rule) !important;
-  border-bottom: none !important;
+  border: none !important;
   color: var(--mute) !important;
-  font-size: .85rem;
+  font-size: .82rem;
+  padding-top: 1.6rem;
 }
-.quarto-title .title { font-size: 2rem; line-height: 1.3; letter-spacing: .01em; }
-.quarto-title-breadcrumbs { display: none !important; }
-h2 { font-size: 1.4rem; }
 
-/* 书页的编号目录 */
-.kb-book-toc { margin-top: 1.6rem; }
+/* —— 书页的编号目录：无行线，悬停浅底 —— */
+.kb-book-toc { margin-top: 1.4rem; }
 .kb-book-toc ol { list-style: none; counter-reset: ch; padding-left: 0; margin: 0; }
 .kb-book-toc li {
   counter-increment: ch;
   display: flex;
   align-items: baseline;
-  padding: .55rem 0;
-  border-bottom: 1px solid var(--rule);
+  padding: .55rem .6rem;
+  margin: 0 -.6rem;
+  border-radius: 4px;
   font-size: 1.05rem;
 }
+.kb-book-toc li:hover { background: rgba(30, 92, 87, .06); }
 .kb-book-toc li::before {
   content: counter(ch, decimal-leading-zero);
   font-family: "Songti SC", "STSong", serif;
   color: var(--teal);
-  font-size: 1.15rem;
-  width: 2.4rem;
+  font-size: 1.1rem;
+  width: 2.2rem;
   flex: none;
+  opacity: .85;
 }
-.kb-book-toc li a { text-decoration: none; }
-.kb-book-toc li a:hover { text-decoration: underline; }
+.kb-book-toc li a { text-decoration: none; color: var(--ink); }
+.kb-book-toc li a:hover { color: var(--teal); }
 
-/* —— 书架（首页）—— */
-.kb-shelf { margin-top: 1.2rem; }
-.kb-zone { margin-bottom: 2.6rem; }
+/* —— 书架 —— */
+.kb-shelf { margin-top: .4rem; }
+.kb-zone { margin-bottom: 3rem; }
 .kb-zone-title {
-  font-size: 1.3rem;
+  border: none !important;
+  padding-bottom: 0 !important;
+  font-size: 1.1rem;
   font-weight: 700;
-  padding-bottom: .4rem;
-  border-bottom: 1px solid var(--rule);
+  letter-spacing: .06em;
   margin-bottom: 1rem;
+  color: var(--ink);
 }
-.kb-books {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
+.kb-zone-title::before {
+  content: "";
+  display: inline-block;
+  width: .42rem;
+  height: .42rem;
+  margin-right: .6rem;
+  vertical-align: .14em;
+  background: var(--teal);
+  border-radius: 50%;
 }
+.kb-books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .kb-book {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  min-height: 104px;
-  padding: 14px 16px;
+  gap: .55rem;
+  padding: 15px 18px;
   background: var(--card);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
+  border-radius: 6px;
   text-decoration: none;
   color: var(--ink) !important;
-  transition: border-color .15s;
+  transition: background .15s, transform .15s;
 }
-.kb-book:hover { border-color: var(--teal); }
+.kb-book:hover { background: #FFFFFF; transform: translateY(-1px); }
 .kb-book-title {
   font-family: "Songti SC", "STSong", serif;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 700;
-  line-height: 1.4;
+  line-height: 1.45;
 }
-.kb-book-meta { font-size: .8rem; color: var(--mute); letter-spacing: .05em; }
+.kb-book:hover .kb-book-title { color: var(--teal); }
+.kb-book-meta { font-size: .78rem; color: var(--mute); letter-spacing: .06em; }
+
 @media (max-width: 767px) {
   .kb-books { grid-template-columns: 1fr; }
 }
