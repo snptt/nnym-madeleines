@@ -1,111 +1,21 @@
-/* 白衣乡路 · 潮间带 知识库：纸白 / 墨 / 水道青 */
-:root {
-  --kb-bg: #FAF8F2;
-  --kb-ink: #1C211F;
-  --kb-teal: #1E5C57;
-  --kb-rule: #E1DBC9;
-  --kb-mute: #6B675C;
-}
-
+/* 只做小幅调整；版式沿用 Quarto 默认（与 Book 相同的阅读样式） */
 body {
-  background: var(--kb-bg);
-  color: var(--kb-ink);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  font-size: 16.5px;
-  line-height: 1.85;
-  -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5,
-.navbar-brand {
-  font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
-}
+/* 首页目录：板块 → 文章 */
+.kb-dir { margin-top: 1rem; }
+.kb-dir > ul { list-style: none; padding-left: 0; }
+.kb-dir > ul > li { margin: .9rem 0; }
+.kb-dir > ul > li > strong { font-size: 1.05rem; }
+.kb-dir ul ul { padding-left: 1.4em; }
+.kb-dir li { margin: .15rem 0; }
 
-a { color: var(--kb-teal); }
-a:hover { color: #123F3B; }
-
-/* 顶栏：只有站名与搜索 */
-.navbar {
-  background: var(--kb-bg) !important;
-  border-bottom: 1px solid var(--kb-rule);
-  min-height: 54px;
-}
-.navbar-brand {
-  color: var(--kb-ink) !important;
-  font-size: 1.12rem;
-  font-weight: 700;
-  letter-spacing: .03em;
-}
-.navbar .navbar-toggler,
-.navbar .quarto-navbar-tools .bi { color: var(--kb-ink); }
-
-/* 左侧目录树 */
-#quarto-sidebar {
-  background: var(--kb-bg) !important;
-  border-right: 1px solid var(--kb-rule);
-  padding-top: .7rem;
-}
-#quarto-sidebar .sidebar-item .sidebar-link {
-  color: var(--kb-ink);
-  font-size: .95rem;
-  line-height: 1.6;
-}
-#quarto-sidebar .sidebar-item .sidebar-link:hover { color: var(--kb-teal); }
-#quarto-sidebar .sidebar-item .sidebar-link.active {
-  color: var(--kb-teal) !important;
-  font-weight: 600;
-}
-#quarto-sidebar .sidebar-item.sidebar-item-section > .sidebar-item-container > .sidebar-link {
-  font-weight: 600;
-}
-#quarto-sidebar .sidebar-item-toggle { color: var(--kb-mute); }
-
-/* 正文 */
-#quarto-document-content { max-width: 760px; }
-.quarto-title .title { font-size: 1.85rem; line-height: 1.35; }
-.quarto-title-breadcrumbs { display: none !important; }
-h2 {
-  font-size: 1.3rem;
-  margin-top: 2.2rem;
-  padding-bottom: .3rem;
-  border-bottom: 1px solid var(--kb-rule);
-}
-
-/* 页首的负责/供稿说明 */
-.kb-meta {
-  font-size: .86rem;
-  color: var(--kb-mute);
-  letter-spacing: .04em;
-  margin: -.3rem 0 1.4rem;
-}
-
-/* 待写占位 */
-.kb-todo {
-  color: var(--kb-mute);
-  font-size: .92rem;
-  font-style: italic;
-}
-
-/* 右侧页内目录 */
-.sidebar nav[role="doc-toc"] ul > li > a { color: var(--kb-teal) !important; }
-.sidebar nav[role="doc-toc"] ul > li > a.active {
-  color: var(--kb-ink) !important;
-  border-left-color: var(--kb-teal) !important;
-}
-
-/* 首页目录：板块 → 文章 → 章节 */
-.kb-dir { line-height: 1.95; margin-top: 1.2rem; }
-.kb-dir ul { list-style: none; margin: 0; padding-left: 0; }
-.kb-dir ul ul {
-  margin: .15rem 0 .9rem;
-  padding-left: 1.25em;
-  border-left: 1px solid var(--kb-rule);
-}
-.kb-dir li { margin: .1rem 0; }
-.kb-dir > ul > li > strong {
-  display: block;
-  font-size: 1.14rem;
-  margin: .9rem 0 .3rem;
-}
-.kb-dir a { text-decoration: none; }
-.kb-dir a:hover { text-decoration: underline; }
+/* 左侧目录：三级层级（板块 → 文章 → 章节）拉开缩进 */
+#quarto-sidebar .sidebar-section.depth1 { padding-left: .6rem; }
+#quarto-sidebar .sidebar-section.depth2 { padding-left: 1rem; }
+#quarto-sidebar .sidebar-item .sidebar-link { font-size: .95rem; }
+#quarto-sidebar .sidebar-item.sidebar-item-section > .sidebar-item-container > .sidebar-link { font-weight: 600; }
+#quarto-sidebar .sidebar-section.depth1 .sidebar-item .sidebar-link { font-size: .92rem; }
+#quarto-sidebar .sidebar-section.depth2 .sidebar-item .sidebar-link { font-size: .9rem; color: #444; }
+#quarto-sidebar .sidebar-item .sidebar-link.active { font-weight: 600; }
