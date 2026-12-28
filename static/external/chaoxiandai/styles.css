@@ -19,3 +19,23 @@ body {
 #quarto-sidebar .sidebar-section.depth1 .sidebar-item .sidebar-link { font-size: .92rem; }
 #quarto-sidebar .sidebar-section.depth2 .sidebar-item .sidebar-link { font-size: .9rem; color: #444; }
 #quarto-sidebar .sidebar-item .sidebar-link.active { font-weight: 600; }
+
+/* 书架（首页 listing 卡片） */
+.listing-item-img-placeholder { display: none; }
+.quarto-grid-item {
+  border: 1px solid #d9d9d2;
+  border-radius: 6px;
+  background: #fff;
+  min-height: 118px;
+  transition: border-color .15s;
+}
+a.quarto-grid-link:hover .quarto-grid-item { border-color: #1E5C57; }
+.quarto-grid-item .card-body { padding: 1rem 1.1rem; }
+.quarto-grid-item .listing-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1f2328;
+  margin-bottom: 0;
+}
+a.quarto-grid-link:hover .listing-title { color: #1E5C57; }
+.quarto-grid-item .card-attribution { display: none; }
