@@ -124,6 +124,7 @@ a:hover { color: #12403C; }
 .kb-book-toc li a:hover { color: var(--teal); }
 
 /* —— 书架 —— */
+#quarto-document-content:has(.kb-hero) #title-block-header { display: none; }
 .kb-hero { margin: .2rem 0 3rem; padding-bottom: 1.7rem; border-bottom: 1px solid var(--rule); }
 .kb-hero-kicker {
   font-size: .78rem;
