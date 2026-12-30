@@ -81,11 +81,22 @@ a:hover { color: #12403C; }
 
 /* —— 正文 —— */
 #quarto-document-content { max-width: 760px; }
-/* 宽屏（版心 1451px 放得下时）：整版（侧栏 + 正文 + 页边目录）在窗口里居中，而不是贴左留一大块空白 */
-@media (min-width: 1460px) {
-  body { max-width: 1451px; margin-left: auto; margin-right: auto; }
-  .navbar-container.container-fluid,
-  .nav-footer { max-width: 1451px; margin-left: auto; margin-right: auto; }
+/* 三栏版式（≥992px）：比照 quarto.org 文档站——侧栏 226 ｜ 28 ｜ 正文 ≤760 ｜ 32 ｜ 本页目录 200，
+   三栏紧贴、整版在窗口里居中（两侧留白相等）；不用 Quarto 默认那套 100/50/50 的宽内边距 */
+@media (min-width: 992px) {
+  #quarto-content.page-columns.page-layout-article {
+    grid-template-columns:
+      minmax(16px, 1fr)
+      [screen-start screen-start-inset] 226px
+      [page-start page-start-inset body-start-outset body-start] 28px
+      [body-content-start] minmax(0, 760px)
+      [body-content-end] 32px
+      [body-end body-end-outset page-end-inset] 200px
+      [page-end screen-end-inset screen-end] minmax(16px, 1fr);
+  }
+  #quarto-content.page-columns.page-layout-article .page-navigation {
+    grid-column: body-content-start / body-content-end;
+  }
 }
 #quarto-document-content:has(.kb-shelf) {
   max-width: 1020px;
