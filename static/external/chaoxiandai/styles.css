@@ -89,6 +89,108 @@ a:hover { color: #12403C; }
 .quarto-title .title { font-size: 1.9rem; line-height: 1.32; letter-spacing: .01em; }
 .quarto-title-breadcrumbs { display: none !important; }
 
+/* —— 文章的题头（Quarto title block，中文标签）：标题 → 栏目 → 著录项（作者 / 所属 / 发布于） —— */
+.quarto-categories { margin-top: .75rem; }
+.quarto-category {
+  font-size: .78rem;
+  letter-spacing: .18em;
+  color: var(--teal);
+  background: transparent;
+  border: none !important;
+  border-radius: 0;
+  padding: 0;
+  font-family: inherit;
+}
+/* 著录项：左列小标签、右列值，逐行对齐（作者 / 所属 / 发布于） */
+#title-block-header.quarto-title-block .quarto-title-meta-author,
+#title-block-header.quarto-title-block .quarto-title-meta {
+  display: grid !important;
+  grid-template-columns: 4.6em minmax(0, 1fr) !important;
+  column-gap: .6rem !important;
+  row-gap: .34rem !important;
+  align-items: baseline;
+}
+#title-block-header.quarto-title-block .quarto-title-meta-author { margin-top: 1.6rem; }
+#title-block-header.quarto-title-block .quarto-title-meta { margin-top: .34rem; }
+/* DOM 顺序是 标签、标签、值、值，靠显式行列摆回 标签-值 成对 */
+#title-block-header.quarto-title-block .quarto-title-meta-author > :nth-child(1) { grid-column: 1; grid-row: 1; }
+#title-block-header.quarto-title-block .quarto-title-meta-author > :nth-child(3) { grid-column: 2; grid-row: 1; }
+#title-block-header.quarto-title-block .quarto-title-meta-author > :nth-child(2) { grid-column: 1; grid-row: 2; }
+#title-block-header.quarto-title-block .quarto-title-meta-author > :nth-child(4) { grid-column: 2; grid-row: 2; }
+#title-block-header.quarto-title-block .quarto-title-meta > div { display: contents; }
+#title-block-header.quarto-title-block .quarto-title-meta > div > .quarto-title-meta-contents { grid-column: 2; }
+#title-block-header.quarto-title-block .quarto-title-meta-heading {
+  font-family: inherit !important;
+  font-size: .72rem !important;
+  font-weight: 400 !important;
+  letter-spacing: .16em;
+  color: var(--mute) !important;
+  opacity: .85;
+  text-transform: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.quarto-title-meta-contents { font-size: .95rem; }
+.quarto-title-meta-contents p { margin: 0; }
+.quarto-title-meta-contents .author {
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.quarto-title-meta-contents .affiliation { color: #3D423F; }
+.quarto-title-meta-contents .date { color: var(--mute); letter-spacing: .02em; }
+.quarto-title-block .description {
+  margin-top: 1.1rem;
+  font-size: .98rem;
+  line-height: 1.9;
+  color: #3D423F;
+}
+#title-block-header { margin-bottom: 2.4rem !important; }
+
+/* —— 文末尾注（正文末尾的 ::: {.kb-endnote} 块） —— */
+.kb-endnote { margin-top: 3.4rem; }
+.kb-endnote-label {
+  font-size: .74rem;
+  letter-spacing: .18em;
+  color: var(--mute);
+  margin-bottom: .4rem;
+}
+.kb-endnote p {
+  font-size: .85rem;
+  line-height: 1.85;
+  color: var(--mute);
+  margin: 0;
+}
+/* 尾注之后紧跟的版权栏不要再空一大截 */
+#quarto-document-content:has(.kb-endnote) #quarto-appendix.default { margin-top: 1.8rem !important; }
+
+/* —— 文末版权 / 许可（Quarto 附录：frontmatter 的 copyright / license） —— */
+#quarto-appendix.default {
+  background-color: transparent !important;
+  border-top: none !important;
+  padding-top: 0 !important;
+  margin-top: 3.4rem !important;
+}
+#quarto-appendix.default section { padding-bottom: 0; }
+#quarto-appendix.default .quarto-appendix-heading {
+  font-family: inherit;
+  font-size: .74rem !important;
+  font-weight: 400 !important;
+  letter-spacing: .18em;
+  color: var(--mute);
+  opacity: 1;
+  border: none;
+  margin: 0 0 .4rem;
+  padding: 0;
+}
+#quarto-appendix.default .quarto-appendix-contents > div {
+  font-size: .85rem;
+  line-height: 1.85;
+  color: var(--mute);
+  opacity: 1;
+}
+
 /* —— 页脚：无上边线 —— */
 .footer, .nav-footer {
   background: transparent !important;
@@ -122,6 +224,14 @@ a:hover { color: #12403C; }
 }
 .kb-book-toc li a { text-decoration: none; color: var(--ink); }
 .kb-book-toc li a:hover { color: var(--teal); }
+/* 目录行尾的作者署名 */
+.kb-book-toc li .kb-byline {
+  margin-left: auto;
+  flex: none;
+  font-size: .85rem;
+  color: var(--mute);
+  letter-spacing: .04em;
+}
 
 /* —— 书架 —— */
 #quarto-document-content:has(.kb-hero) #title-block-header { display: none; }
