@@ -124,6 +124,35 @@ a:hover { color: #12403C; }
 .kb-book-toc li a:hover { color: var(--teal); }
 
 /* —— 书架 —— */
+.kb-hero { margin: .2rem 0 3rem; padding-bottom: 1.7rem; border-bottom: 1px solid var(--rule); }
+.kb-hero-kicker {
+  font-size: .78rem;
+  letter-spacing: .12em;
+  color: var(--mute);
+  margin-bottom: 1.4rem;
+}
+.kb-hero-verse {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
+  font-size: 1.4rem;
+  line-height: 2.05;
+  color: var(--ink);
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--teal);
+  margin-bottom: 1.7rem;
+}
+.kb-hero-note {
+  max-width: 44rem;
+  font-size: .98rem;
+  line-height: 1.95;
+  color: #3D423F;
+  margin-bottom: .7rem;
+}
+.kb-hero-rule {
+  max-width: 44rem;
+  font-size: .84rem;
+  line-height: 1.8;
+  color: var(--mute);
+}
 .kb-shelf { margin-top: .4rem; }
 .kb-zone { margin-bottom: 3rem; }
 .kb-zone-title {
@@ -146,6 +175,7 @@ a:hover { color: #12403C; }
   border-radius: 50%;
 }
 .kb-books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.kb-books:has(> a:only-child) { grid-template-columns: minmax(0, 30rem); }
 .kb-book {
   display: flex;
   flex-direction: column;
