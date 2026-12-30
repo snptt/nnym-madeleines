@@ -81,13 +81,11 @@ a:hover { color: #12403C; }
 
 /* —— 正文 —— */
 #quarto-document-content { max-width: 760px; }
-/* 没有本页目录的页面（无 #TOC）：正文在版心内居中，宽屏下不再整篇贴左、右边空一大块 */
-@media (min-width: 992px) {
-  body:not(:has(#TOC)) #quarto-document-content {
-    grid-column: body-content-start / screen-end;
-    margin-left: auto;
-    margin-right: auto;
-  }
+/* 宽屏（版心 1451px 放得下时）：整版（侧栏 + 正文 + 页边目录）在窗口里居中，而不是贴左留一大块空白 */
+@media (min-width: 1460px) {
+  body { max-width: 1451px; margin-left: auto; margin-right: auto; }
+  .navbar-container.container-fluid,
+  .nav-footer { max-width: 1451px; margin-left: auto; margin-right: auto; }
 }
 #quarto-document-content:has(.kb-shelf) {
   max-width: 1020px;
